@@ -3,7 +3,7 @@
 
 package:
   name: r-reordercluster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 38862ba2ef2a88ea70b12d50352a96f3b2ea032861256702387989bdfb20017f
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
